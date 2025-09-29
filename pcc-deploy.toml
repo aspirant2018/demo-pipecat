@@ -1,0 +1,6 @@
+agent_name = "my_agent"
+image = "rahim707/my_agent:latest"  # 👈 Update this line
+secret_set = "quickstart-secrets"
+
+[scaling]
+	min_agents = 1
